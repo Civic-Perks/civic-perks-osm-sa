@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":25.63,"west":45.73,"north":25.64,"east":45.74},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/8269805501",25.63462,45.73235,"STC","man_made/tower"],["way/1350675891",25.63699,45.73919,"","amenity/fuel"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":27.03,"west":49.63,"north":27.04,"east":49.64},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/1375017268",27.0339,49.63214,"","military/checkpoint"],["way/1136638522",27.03395,49.63202,"BLOCKED for Civilian","barrier/wall"]]}

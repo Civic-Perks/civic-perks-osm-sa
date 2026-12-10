@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":26.01,"west":43.73,"north":26.02,"east":43.74},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/4687598777",26.01228,43.7362,"","amenity/place_of_worship"],["way/1064881796",26.0131,43.73588,"old town","landuse/residential"]]}

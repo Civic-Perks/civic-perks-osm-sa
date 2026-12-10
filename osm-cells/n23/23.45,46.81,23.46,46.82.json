@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":23.45,"west":46.81,"north":23.46,"east":46.82},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/12265720251",23.45622,46.81165,"","man_made/water_tower"],["node/12265720252",23.45624,46.81124,"","amenity/water_point"]]}

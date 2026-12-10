@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":27.76,"west":48.87,"north":27.77,"east":48.88},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/6226323186",27.76796,48.87108,"","amenity/bus_station"],["way/1356014584",27.76992,48.87702,"","aeroway/helipad"]]}

@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":27.11,"west":49.03,"north":27.12,"east":49.04},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/5863483187",27.11135,49.03515,"","office/company"],["node/12648272747",27.11733,49.03347,"Speed Trap","highway/speed_camera"]]}

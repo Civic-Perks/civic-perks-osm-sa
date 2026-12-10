@@ -1,0 +1,1 @@
+{"schema":"civic-perks.osm-places/cell/1","cell":{"south":29.99,"west":40.23,"north":30,"east":40.24},"source":"OpenStreetMap, Geofabrik extract","license":"ODbL-1.0","attribution":"© OpenStreetMap contributors","count":2,"places":[["node/10216027701",29.99111,40.23212,"مدرسة رياض المواهب","amenity/school"],["way/1550438377",29.99458,40.23086,"مقبرة اللقائط","landuse/cemetery"]]}
