@@ -4,8 +4,9 @@ The named places and the cities of **Saudi Arabia** (SA), cut so
 a map can read one part at a time. Every row is `[id, lat, lon, name, kind]`: the OSM id,
 the point, the name and the tag pair that draws it.
 
-- 134,239 places in 14 part(s) of this repository
+- 134,267 places in 14 part(s) of this repository
 - 17,384 cities, towns, villages and hamlets in 3 file(s) under `cities/`
+- 2,950 transport stops and 75 route relations under `transport/` (stops `[id, lat, lon, name, kind, mode, routeIds[]]`; routes `[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]`)
 - source: OpenStreetMap, Geofabrik extract
 - licence: ODbL-1.0 — data © OpenStreetMap contributors
 
@@ -101,7 +102,7 @@ The cities and towns this repository names — **56 cities**, **230 towns** and 
 | البديع الشمالي | town | 22.0233 | 46.5621 |
 | البرك | town | 18.2172 | 41.5364 |
 | البشائر | town | 19.7403 | 41.9197 |
-| البكيرية | town | 26.1499 | 43.6653 |
+| البكيرية | town | 26.1499 | 43.6654 |
 | التوبي | town | 26.5578 | 49.9917 |
 | الثمد | town | 25.5280 | 39.3395 |
 | الجارودية | town | 26.5414 | 49.9847 |

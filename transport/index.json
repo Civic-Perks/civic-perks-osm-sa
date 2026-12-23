@@ -1,0 +1,36 @@
+{
+ "schema": "civic-perks.osm-transport/country/1",
+ "country": {
+  "iso": "SA",
+  "name": "Saudi Arabia"
+ },
+ "at": "2026-12-23T10:39:04Z",
+ "source": "OpenStreetMap, Geofabrik extract",
+ "license": "ODbL-1.0",
+ "attribution": "\u00a9 OpenStreetMap contributors",
+ "count": 2950,
+ "parts": [
+  {
+   "file": "transport/stops/part-0001.json",
+   "count": 2950,
+   "bytes": 373043,
+   "south": 16.6945,
+   "north": 31.4208
+  }
+ ],
+ "bytes": 373043,
+ "maxBytesPerPart": 900000,
+ "row": "[id, lat, lon, name, kind, mode, routeIds[]]",
+ "routes": {
+  "count": 75,
+  "parts": [
+   {
+    "file": "transport/routes/part-0001.json",
+    "count": 75,
+    "bytes": 48691
+   }
+  ],
+  "bytes": 48691,
+  "row": "[routeId, mode, ref, name, from, to, operator, colour, destinations[], stops[]]"
+ }
+}
